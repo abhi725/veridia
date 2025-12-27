@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | Veridia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700;900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo neon-text" style="font-weight:900; font-size:1.5rem;">VERIDIA</div>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="features.html" style="color:var(--primary-orange); opacity:1;">Features</a>
+                    <a href="security.html">Security</a>
+                    <a href="about.html">About</a>
+                </div>
+                <a href="#contact" class="btn-primary">Deploy Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding" style="padding-top: 180px;">
+        <div class="container">
+            <h1 class="animate-up" style="font-size: 4rem; margin-bottom: 20px;">The Veridia <span
+                    class="neon-text">Engine</span></h1>
+            <p class="animate-up" style="font-size: 1.5rem; color: var(--text-muted); max-width: 800px;">
+                Three pillars of uncompromising performance. Built for the regulated enterprise.
+            </p>
+        </div>
+    </section>
+
+    <!-- RAG Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="glass-panel animate-up" style="padding: 60px; display: flex; gap: 60px; align-items: center;">
+                <div style="flex:1">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Zero-Hallucination <span
+                            class="neon-text">RAG</span></h2>
+                    <p style="margin-bottom: 20px; line-height: 1.8;">
+                        Traditional LLMs make things up. Veridia doesn't. Our Retrieval-Augmented Generation (RAG)
+                        engine is strictly bounded by your verified knowledge base. If it's not in your docs, we don't
+                        say it.
+                    </p>
+                    <ul style="list-style: none; color: var(--text-muted);">
+                        <li style="margin-bottom: 10px;">• Exact citation of source documents</li>
+                        <li style="margin-bottom: 10px;">• Role-based access control for answers</li>
+                        <li>• Real-time knowledge updates</li>
+                    </ul>
+                </div>
+                <div style="flex:1; text-align: center;">
+                    <div style="font-size: 8rem;">🧠</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voice Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="glass-panel animate-up"
+                style="padding: 60px; display: flex; gap: 60px; align-items: center; flex-direction: row-reverse;">
+                <div style="flex:1">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Ephemeral <span class="neon-text">Voice</span>
+                    </h2>
+                    <p style="margin-bottom: 20px; line-height: 1.8;">
+                        Process sensitive calls without retention. Audio is streamed, transcribed, acted upon, and
+                        securely overwritten in RAM. Nothing hits the disk.
+                    </p>
+                    <ul style="list-style: none; color: var(--text-muted);">
+                        <li style="margin-bottom: 10px;">• < 200ms Latency</li>
+                        <li style="margin-bottom: 10px;">• PII Redaction at the edge</li>
+                        <li>• 50+ Languages supported</li>
+                    </ul>
+                </div>
+                <div style="flex:1; text-align: center;">
+                    <div style="font-size: 8rem;">🎙️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="section-padding" style="padding: 40px 0;">
+        <div class="container" style="text-align: center; color: var(--text-muted);">
+            &copy; 2025 Veridia AI.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

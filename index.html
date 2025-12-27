@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veridia | The AI Agent for Regulated Enterprise</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo neon-text" style="font-weight:900; font-size:1.5rem;">VERIDIA</div>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="features.html">Features</a>
+                    <a href="security.html">Security</a>
+                    <a href="about.html">About</a>
+                </div>
+                <a href="#contact" class="btn-primary">Deploy Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>
+                    <div class="word" style="display:inline-block">Compliance</div>
+                    <div class="word" style="display:inline-block">Risk</div>
+                    <div class="word" style="display:inline-block; color:var(--primary-orange)">Zero.</div>
+                </h1>
+                <p class="sub-head">We deploy the full Gemini/Rasa conversational platform inside your firewall. Data
+                    sovereignty guaranteed.</p>
+                <div class="hero-cta">
+                    <a href="features.html" class="btn-primary">Explore Features</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners / Trust -->
+    <section class="section-padding" style="background: rgba(255,255,255,0.02)">
+        <div class="container">
+            <div class="proof-logos animate-up"
+                style="display:flex; justify-content:space-between; opacity:0.5; font-family:var(--font-heading); font-size:1.5rem">
+                <span>RASA</span>
+                <span>GEMINI</span>
+                <span>ISO 27001</span>
+                <span>GDPR READY</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Preview -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="animate-up" style="font-size: 3rem; margin-bottom: 60px;">Uncompromising <span
+                    class="neon-text">Performance</span></h2>
+
+            <div class="features-grid">
+                <div class="feature-card glass-panel animate-up">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Private Cloud</h3>
+                    <p style="color:var(--text-muted); margin-top:10px">Your infrastructure, your rules. Zero external
+                        data leakage.</p>
+                </div>
+                <div class="feature-card glass-panel animate-up">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Ephemeral Voice</h3>
+                    <p style="color:var(--text-muted); margin-top:10px">Instant transcription and deletion. Compliance
+                        by design.</p>
+                </div>
+                <div class="feature-card glass-panel animate-up">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Zero Hallucination</h3>
+                    <p style="color:var(--text-muted); margin-top:10px">RAG architecture grounded strictly in your
+                        knowledge base.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="section-padding" style="padding: 40px 0;">
+        <div class="container" style="text-align: center; color: var(--text-muted);">
+            &copy; 2025 Veridia AI.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
